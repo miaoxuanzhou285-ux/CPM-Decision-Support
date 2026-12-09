@@ -1506,3 +1506,5 @@ write_results.py · B 批候选，待审后纳入
 [原件版本、工作区位置与 SHA-256](../docs-background/README.md)记录开题终版、Research Roadmap 0815 及开题评审表件。[研究基线](../docs-background/RESEARCH_BASELINE.md)区分 H1–H5 的开题定义、Roadmap 补充方法和现行实验。[开题评审意见与响应](../docs-background/Proposal_Review_Feedback.md)保留原句及来源核实范围。
 
 [参考文献核验与来源索引](../docs-background/literature/LITERATURE_INDEX.md) · [研究文献矩阵](../docs-background/literature/LITERATURE_MATRIX.md) · [BibTeX](../docs-background/literature/references.bib)。文献索引保留实际版本、源路径或原文入口及授权状态。
+
+[脱敏开题报告全文](../docs-background/Thesis_Proposal_Final.md) · [实际 PDF 版本与授权](../docs-background/literature/PDF_INVENTORY.md)。论文 PDF 条目记录内容哈希、授权、仓库路径或本地保全目录。导师 Roadmap 全文继续受控，研究范围以开题终版及研究决策为准。

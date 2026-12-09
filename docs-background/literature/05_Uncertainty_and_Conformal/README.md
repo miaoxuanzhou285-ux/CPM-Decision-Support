@@ -8,3 +8,8 @@
 - Dimitris Bertsimas 等（2011） · Stage III/IV，F04。[出处](https://doi.org/10.1137/080734510)
 
 [文献矩阵](../LITERATURE_MATRIX.md) · [原件索引](../LITERATURE_INDEX.md)
+
+## 仓库内授权全文
+
+- [Conformal Inference for Online Prediction with Arbitrary Distribution Shifts](gibbs2024.pdf) · CC BY 4.0
+- [Split Conformal Prediction and Non-Exchangeable Data](oliveira2024.pdf) · CC BY 4.0

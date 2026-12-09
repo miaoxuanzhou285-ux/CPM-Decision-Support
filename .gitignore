@@ -310,3 +310,14 @@ Thumbs.db
 !/results/evidence/d15-residual-association.csv
 !/results/evidence/stage-iv-absolute-summary.csv
 !/results/evidence/stage-iv-event-summary.csv
+
+# Curated full-text exceptions (CC BY 4.0); keep other PDF files ignored.
+/docs-background/_local/
+!/docs-background/literature/04_Surrogate_Optimization/tsochatzidi2025.pdf
+!/docs-background/literature/04_Surrogate_Optimization/sadana2025.pdf
+!/docs-background/literature/04_Surrogate_Optimization/prudencio2024.pdf
+!/docs-background/literature/05_Uncertainty_and_Conformal/gibbs2024.pdf
+!/docs-background/literature/04_Surrogate_Optimization/vega2025.pdf
+!/docs-background/literature/01_CPM_and_MSD/hurley2022.pdf
+!/docs-background/literature/06_Inverse_Optimization_and_CIO/dimanidis2026.pdf
+!/docs-background/literature/05_Uncertainty_and_Conformal/oliveira2024.pdf

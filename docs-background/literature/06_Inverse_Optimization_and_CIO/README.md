@@ -9,3 +9,7 @@
 - Ioannis Dimanidis 等（2026） · Stage IV，F03。[出处](https://openreview.net/forum?id=lSj2gXoeCy)
 
 [文献矩阵](../LITERATURE_MATRIX.md) · [原件索引](../LITERATURE_INDEX.md)
+
+## 仓库内授权全文
+
+- [Offline Reinforcement Learning via Inverse Optimization](dimanidis2026.pdf) · CC BY 4.0

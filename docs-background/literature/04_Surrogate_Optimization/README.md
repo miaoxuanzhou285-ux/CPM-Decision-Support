@@ -12,3 +12,10 @@
 - Adam N. Elmachtoub 等（2022） · Stage II/III，F03。[出处](https://doi.org/10.1287/mnsc.2020.3922)
 
 [文献矩阵](../LITERATURE_MATRIX.md) · [原件索引](../LITERATURE_INDEX.md)
+
+## 仓库内授权全文
+
+- [A novel surrogate-based optimisation framework for pharmaceutical process systems](tsochatzidi2025.pdf) · CC BY 4.0
+- [A survey of contextual optimization methods for decision-making under uncertainty](sadana2025.pdf) · CC BY 4.0
+- [A Survey on Offline Reinforcement Learning: Taxonomy, Review, and Open Problems](prudencio2024.pdf) · CC BY 4.0
+- [Data-driven model predictive control for continuous pharmaceutical manufacturing](vega2025.pdf) · CC BY 4.0

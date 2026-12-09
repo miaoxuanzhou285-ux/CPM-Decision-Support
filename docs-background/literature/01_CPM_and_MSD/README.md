@@ -11,3 +11,7 @@
 - 国家药品监督管理局药品审评中心（2023） · Stage 0，F01。[出处](https://www.cnpharm.com/c/2023-03-22/1014407.shtml)
 
 [文献矩阵](../LITERATURE_MATRIX.md) · [原件索引](../LITERATURE_INDEX.md)
+
+## 仓库内授权全文
+
+- [Development and Use of a Residence Time Distribution (RTD) Model Control Strategy for a Continuous Manufacturing Drug Product Pharmaceutical Process](hurley2022.pdf) · CC BY 4.0

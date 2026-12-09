@@ -14,3 +14,5 @@
 [参考文献 BibTeX](references.bib) · [文献矩阵](LITERATURE_MATRIX.md) · [文献原件与版本索引](LITERATURE_INDEX.md)
 
 F01 重点核工艺分段、时间传播与可解释性；F02 重点核预测到资格判断的贡献边界；F03 重点核同状态比较及任务定义的决策误差；F04 重点核不确定集合、校准对象及最坏情形评价。Physics-informed AI 的解释与机理验证、Bootstrap 对生产区间依赖的条件、离线替代动作的可辨识评价仍留作定向复读，未新增方法决策。
+
+[实际 PDF 版本、SHA-256 与授权](PDF_INVENTORY.md) 列出 8 份可阅读的仓库 PDF 和受控本地原件。文献矩阵与已有阅读笔记继续沿用。

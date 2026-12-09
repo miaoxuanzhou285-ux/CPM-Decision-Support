@@ -1496,3 +1496,7 @@ write_results.py · B 批候选，待审后纳入
 ## 仓库内的汇总产物
 
 [Stage I、D12、D13、D15 与 Stage IV 的结果文件](../results/evidence/README.md)按 EXP/D 编号列出仓库文件、原位置和源 SHA-256。[论文汇总图](../results/figures/README.md)由列级摘录表重绘。逐样本、逐候选和受控明细继续使用原位置。
+
+## 导师反馈记录
+
+[2026-12-08 导师研究进度汇报反馈](meetings/2026-12-08-supervisor-meeting.md)。原科研工作区路径为 `00_项目说明/meetings/2026-12-08-supervisor-meeting.md`。记录 F01–F04 及待讨论问题。源记录 SHA-256 为 `4149f766ee0d6c4c7444798a370386559257a1d4f71d766a58eeffbfaf3efff8`。

@@ -8,6 +8,8 @@ Sparse-supervision learning and reliable decision support for continuous pharmac
 
 ## 研究技术路线
 
+研究路线与 H1–H5 以开题终版 §4.6 为准。导师 Research Roadmap 补充方法设计。详见 [研究背景索引](docs-background/README.md)。
+
 本研究基于 MSD 连续片剂生产的离线观测数据，关注两个核心问题：一是稀疏质量监督下的代理模型学习，二是代理模型进入优化后产生的离轨风险与决策可靠性问题。
 
 研究按照“数据定义—代理学习—候选生成—预测校准—推荐资格判断”的顺序展开。
@@ -41,7 +43,7 @@ Sparse-supervision learning and reliable decision support for continuous pharmac
 - [项目状态](docs/PROJECT_STATUS.md) · [研究决策](docs/RESEARCH_DECISIONS.md) · [实验计划](docs/EXPERIMENT_PLAN.md) · [论文状态](docs/THESIS_STATUS.md)
 - [核心研究报告](docs/reports/README.md) · [实验汇总与核验](results/evidence/README.md) · [论文汇总图](results/figures/README.md)
 - [背景材料](docs-background/README.md) · [证据索引](docs/EVIDENCE_INDEX.md) · [目录映射](docs/DIRECTORY_MAP.md) · [协作规则](AGENTS.md)
-- [导师会议与研究反馈](docs/meetings/README.md)
+- [导师会议与研究反馈](docs/meetings/README.md) · [2026-12-08 导师进度汇报反馈](docs/meetings/2026-12-08-supervisor-meeting.md)
 
 
 ## 目录

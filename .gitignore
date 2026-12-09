@@ -221,3 +221,76 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CPM research workspace rules
+# Environments and local tooling
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.agents/
+.codex/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Source-workspace material
+/_CPM-Decision-Support-init/
+/00_项目说明/
+/01_汇报论文成品/
+/02_代码工程/
+/03_数据/
+/04_实验结果与图表/
+/05_脚本工具/
+/06_文献资料/
+/07_培养流程附件/
+/08_毕业论文/
+/90_旧版本归档/
+/99_临时渲染缓存/
+/report_assets/
+/seven-pet-run/
+/tmp/
+
+# Licensed data, intermediate tables, and output trees
+**/MSOM data external sharing/
+**/Dataset/
+**/dataset_v4/
+**/dataset_v5/
+**/dataset_v5_60s/
+**/save/
+**/checkpoints/
+/data/raw/
+/data/processed/
+/data/private/
+/results/private/
+/results/runs/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.parquet
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.zip
+*.7z
+*.rar
+*.log
+*.pdf
+*.docx
+*.pptx

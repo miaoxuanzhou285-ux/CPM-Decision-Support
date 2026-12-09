@@ -294,3 +294,19 @@ Thumbs.db
 *.pdf
 *.docx
 *.pptx
+
+# Allow only reviewed summary tables tracked in C2.
+!/results/evidence/stage-i-v02-contrasts.csv
+!/results/evidence/x07-time-axis-contrasts.csv
+!/results/evidence/x08-contrasts.csv
+!/results/evidence/x09-contrasts.csv
+!/results/evidence/x10-contrasts.csv
+!/results/evidence/x11-contrasts.csv
+!/results/evidence/d13-bridge-contrasts.csv
+!/results/evidence/d12-h3-strategies.csv
+!/results/evidence/d12-h3-association.csv
+!/results/evidence/d12-h4-u1-minus-u0.csv
+!/results/evidence/d15-u0-u3-coverage.csv
+!/results/evidence/d15-residual-association.csv
+!/results/evidence/stage-iv-absolute-summary.csv
+!/results/evidence/stage-iv-event-summary.csv

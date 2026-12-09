@@ -28,3 +28,8 @@ python -m venv .venv
 两套实验工程以原名和同级关系存放。仓库提供经审查的课题入口、汇总和验收脚本以及部分冻结 JSON。上游 MultistageNet 模型、派生模型、早期辅助实现和部分工具保留在受控本地包。Stage I 与 D13 等入口会直接或传递依赖这些文件。完整运行还需恢复原配置路径、授权数据及上游证据；本轮已核对 Python 语法和冻结字节。
 
 [代码来源与保全状态](B_PROVENANCE.md) · [上游许可](UPSTREAM.md) · [恢复路径与哈希](../configs/RESTORE_MANIFEST.md)
+
+
+## C2 证据查看
+
+[结果表与核验字段](../results/evidence/README.md)列出可核对的汇总数值和完整源文件 SHA-256。[论文汇总图](../results/figures/README.md)使用对应汇总列。逐样本推断、从原始数据重算经验指标和训练仍需授权数据与完整依赖。本轮核验限于摘录、图表和提交内容。

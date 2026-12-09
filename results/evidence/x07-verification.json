@@ -1,0 +1,5 @@
+{
+  "replayed_checkpoints": 105,
+  "max_prediction_delta_kp": 0.0,
+  "max_validation_mse_delta": 0.0
+}

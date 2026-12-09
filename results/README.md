@@ -12,3 +12,6 @@
 | Stage IV | `dataset_v5_60s_stage3_inverse_rationalization_formal_summary.csv`、`dataset_v5_60s_fill_change_event_io_formal_summary.csv`、`stage4_history_audit_20261204/`。保留 `NO_GO_STOP_AFTER_STAGE3A` 和 `NO_GO_EVENT_STAGE3B` 及触发门槛。 |
 
 建议候选结果优先取去标识汇总与可发布图表。逐样本、候选级、可能可联结的逐区间表、原始日志和模型文件继续由受控存档负责。每个外部产物以实验 ID、冻结版本、相对路径、大小和哈希核验。
+
+
+[仓库内汇总结果、完成与核验字段](evidence/README.md) · [论文汇总图](figures/README.md)

@@ -42,9 +42,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E007
 
-数据构建 · B 批候选，待审后纳入
+数据构建 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/build_dataset_v5.py`
+
+[仓库文件](../MultistageNet-main%202/analysis/build_dataset_v5.py)
 
 ### E008
 
@@ -72,15 +74,19 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E012
 
-入口 · B 批候选，待审后纳入
+入口 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_entered_floor.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_entered_floor.py)
+
 ### E013
 
-配置 · B 批候选，待审后纳入
+配置 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_entered_floor_v02/protocol.json`
+
+[仓库文件](../configs/stage1_entered_floor_v02/protocol.json)
 
 ### E014
 
@@ -90,9 +96,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E015
 
-完成标记 · C 批候选，待审后纳入
+完成标记 · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_entered_floor_v02/complete.json`
+
+[仓库汇总](../results/evidence/stage-i-v02-completion.json)
 
 ### E016
 
@@ -102,9 +110,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E017
 
-冻结协议 · B 批候选，待审后纳入
+冻结协议 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_entered_floor_v02_time_axis_sensitivity/protocol.json`
+
+[仓库文件](../configs/stage1_entered_floor_v02_time_axis_sensitivity/protocol.json)
 
 ### E018
 
@@ -130,15 +140,19 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E021
 
-冻结协议 · B 批候选，待审后纳入
+冻结协议 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_label_density_x10/protocol.json`
 
+[仓库文件](../configs/stage1_label_density_x10/protocol.json)
+
 ### E022
 
-完成标记 · C 批候选，待审后纳入
+完成标记 · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_label_density_x10/complete.json`
+
+[仓库汇总](../results/evidence/x10-completion.json)
 
 ### E023
 
@@ -150,27 +164,35 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E024
 
-配置 · B 批候选，待审后纳入
+配置 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_structure_long_budget_x11/protocol.json`
 
+[仓库文件](../configs/stage1_structure_long_budget_x11/protocol.json)
+
 ### E025
 
-完成标记 · C 批候选，待审后纳入
+完成标记 · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_structure_long_budget_x11/complete.json`
 
+[仓库汇总](../results/evidence/x11-completion.json)
+
 ### E026
 
-入口 · B 批候选，待审后纳入
+入口 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/evaluate_dataset_v5_60s_final_candidate_framework.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/evaluate_dataset_v5_60s_final_candidate_framework.py)
+
 ### E027
 
-配置 · B 批候选，待审后纳入
+配置 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/dataset_v5_60s_final_candidate_formal_protocol.json`
+
+[仓库文件](../configs/dataset_v5_60s_final_candidate_formal/dataset_v5_60s_final_candidate_formal_protocol.json)
 
 ### E028
 
@@ -198,9 +220,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E032
 
-30 s 入口 · B 批候选，待审后纳入
+30 s 入口 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/evaluate_dataset_v5_batch_conformal.py`
+
+[仓库文件](../MultistageNet-main%202/analysis/evaluate_dataset_v5_batch_conformal.py)
 
 ### E033
 
@@ -210,9 +234,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E034
 
-绝对代码 · B 批候选，待审后纳入
+绝对代码 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/evaluate_dataset_v5_60s_stage3_inverse_rationalization.py`
+
+[仓库文件](../MultistageNet-main%202/analysis/evaluate_dataset_v5_60s_stage3_inverse_rationalization.py)
 
 ### E035
 
@@ -222,27 +248,35 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E036
 
-结果 · C 批候选，待审后纳入
+结果 · C2 仓库汇总
 
 原位置 `MultistageNet-main 2/save/analysis/dataset_v5_60s_stage3_inverse_rationalization_formal_summary.csv`
 
+[仓库汇总](../results/evidence/stage-iv-absolute-summary.csv)
+
 ### E037
 
-事件代码 · B 批候选，待审后纳入
+事件代码 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/evaluate_dataset_v5_60s_fill_change_event_io.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/evaluate_dataset_v5_60s_fill_change_event_io.py)
+
 ### E038
 
-配置 · B 批候选，待审后纳入
+配置 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/dataset_v5_60s_fill_change_event_io_formal_protocol.json`
 
+[仓库文件](../configs/dataset_v5_60s_fill_change_event_io_formal/dataset_v5_60s_fill_change_event_io_formal_protocol.json)
+
 ### E039
 
-结果 · C 批候选，待审后纳入
+结果 · C2 仓库汇总
 
 原位置 `MultistageNet-main 2/save/analysis/dataset_v5_60s_fill_change_event_io_formal_summary.csv`
+
+[仓库汇总](../results/evidence/stage-iv-event-summary.csv)
 
 ### E040
 
@@ -252,9 +286,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E041
 
-配对差 · C 批候选，待审后纳入
+配对差 · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_entered_floor_v02/contrasts.csv`
+
+[仓库汇总](../results/evidence/stage-i-v02-contrasts.csv)
 
 ### E042
 
@@ -282,9 +318,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E046
 
-入口 · B 批候选，待审后纳入
+入口 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_physical_budget_bridge.py`
+
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_physical_budget_bridge.py)
 
 ### E047
 
@@ -294,9 +332,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E048
 
-协议 · B 批候选，待审后纳入
+协议 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_physical_budget_bridge/protocol.json`
+
+[仓库文件](../configs/stage1_physical_budget_bridge/protocol.json)
 
 ### E049
 
@@ -312,9 +352,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E051
 
-入口 · B 批候选，待审后纳入
+入口 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_physical_weight_dose.py`
+
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_physical_weight_dose.py)
 
 ### E052
 
@@ -324,9 +366,11 @@ EXP-X07 · 原工作区或受控存档，A 批仅索引
 
 ### E053
 
-协议 · B 批候选，待审后纳入
+协议 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_physical_weight_dose/protocol.json`
+
+[仓库文件](../configs/stage1_physical_weight_dose/protocol.json)
 
 ### E054
 
@@ -414,15 +458,19 @@ Physical 共形校准与候选失效诊断 · 原工作区或受控存档，A �
 
 ### E066
 
-联跑入口 · B 批候选，待审后纳入
+联跑入口 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/run_stage23_d12.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/run_stage23_d12.py)
+
 ### E067
 
-汇总入口 · B 批候选，待审后纳入
+汇总入口 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/summarize_stage23_d12.py`
+
+[仓库文件](../MultistageNet-main%202/analysis/summarize_stage23_d12.py)
 
 ### E068
 
@@ -444,21 +492,27 @@ Physical 共形校准与候选失效诊断 · 原工作区或受控存档，A �
 
 ### E071
 
-配对结果 · C 批候选，待审后纳入
+配对结果 · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_entered_floor_v02_time_axis_sensitivity/contrasts.csv`
 
+[仓库汇总](../results/evidence/x07-time-axis-contrasts.csv)
+
 ### E072
 
-配对结果 · C 批候选，待审后纳入
+配对结果 · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_label_density_x10/contrasts.csv`
 
+[仓库汇总](../results/evidence/x10-contrasts.csv)
+
 ### E073
 
-配对差 · C 批候选，待审后纳入
+配对差 · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_structure_long_budget_x11/contrasts.csv`
+
+[仓库汇总](../results/evidence/x11-contrasts.csv)
 
 ### E074
 
@@ -498,15 +552,19 @@ EXP-X07 执行前备份 · 原工作区或受控存档，A 批仅索引
 
 ### E080
 
-冻结协议 · B 批候选，待审后纳入
+冻结协议 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/stage12_physical_bridge_v1/protocol.json`
 
+[仓库文件](../configs/stage12_physical_bridge_v1/protocol.json)
+
 ### E081
 
-冻结协议 · B 批候选，待审后纳入
+冻结协议 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/press_eligibility_ablation_20261204/protocol.json`
+
+[仓库文件](../configs/press_eligibility_ablation_20261204/protocol.json)
 
 ### E082
 
@@ -516,9 +574,11 @@ EXP-X07 执行前备份 · 原工作区或受控存档，A 批仅索引
 
 ### E083
 
-冻结协议 · B 批候选，待审后纳入
+冻结协议 · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/stage3_u23_d15_20261204/protocol.json`
+
+[仓库文件](../configs/stage3_u23_d15_20261204/protocol.json)
 
 ### E084
 
@@ -528,9 +588,11 @@ EXP-X07 执行前备份 · 原工作区或受控存档，A 批仅索引
 
 ### E085
 
-复现入口 · B 批候选，待审后纳入
+复现入口 · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_press_eligibility_ablation.py`
+
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_press_eligibility_ablation.py)
 
 ### E086
 
@@ -642,15 +704,19 @@ action_conditional_physical.py · B 批候选，待审后纳入
 
 ### E104
 
-audit_stage1_final_evidence.py · B 批候选，待审后纳入
+audit_stage1_final_evidence.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/audit_stage1_final_evidence.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/audit_stage1_final_evidence.py)
+
 ### E105
 
-check_stage12_bridge_factorial.py · B 批候选，待审后纳入
+check_stage12_bridge_factorial.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/check_stage12_bridge_factorial.py`
+
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/check_stage12_bridge_factorial.py)
 
 ### E106
 
@@ -666,33 +732,43 @@ evaluate_dataset_v5_60s_weak_supervision.py · B 批候选，待审后纳入
 
 ### E108
 
-run_stage12_bridge.py · B 批候选，待审后纳入
+run_stage12_bridge.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage12_bridge.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage12_bridge.py)
+
 ### E109
 
-run_stage1_exp_x07.py · B 批候选，待审后纳入
+run_stage1_exp_x07.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_exp_x07.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_exp_x07.py)
+
 ### E110
 
-run_stage1_label_density_x10.py · B 批候选，待审后纳入
+run_stage1_label_density_x10.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_label_density_x10.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_label_density_x10.py)
+
 ### E111
 
-run_stage1_structure_x11.py · B 批候选，待审后纳入
+run_stage1_structure_x11.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_structure_x11.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_structure_x11.py)
+
 ### E112
 
-run_stage1_x08_x09.py · B 批候选，待审后纳入
+run_stage1_x08_x09.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_x08_x09.py`
+
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_x08_x09.py)
 
 ### E113
 
@@ -702,57 +778,75 @@ stage1_time_axis_model.py · B 批候选，待审后纳入
 
 ### E114
 
-summarize_stage12_bridge.py · B 批候选，待审后纳入
+summarize_stage12_bridge.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage12_bridge.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage12_bridge.py)
+
 ### E115
 
-summarize_stage1_exp_x07.py · B 批候选，待审后纳入
+summarize_stage1_exp_x07.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_exp_x07.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_exp_x07.py)
+
 ### E116
 
-summarize_stage1_label_density_x10.py · B 批候选，待审后纳入
+summarize_stage1_label_density_x10.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_label_density_x10.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_label_density_x10.py)
+
 ### E117
 
-summarize_stage1_structure_x11.py · B 批候选，待审后纳入
+summarize_stage1_structure_x11.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_structure_x11.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_structure_x11.py)
+
 ### E118
 
-summarize_stage1_x08_x09.py · B 批候选，待审后纳入
+summarize_stage1_x08_x09.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_x08_x09.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage1_x08_x09.py)
+
 ### E119
 
-test_stage1_physical_budget_bridge.py · B 批候选，待审后纳入
+test_stage1_physical_budget_bridge.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/test_stage1_physical_budget_bridge.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/test_stage1_physical_budget_bridge.py)
+
 ### E120
 
-test_stage1_physical_weight_dose.py · B 批候选，待审后纳入
+test_stage1_physical_weight_dose.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/test_stage1_physical_weight_dose.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/test_stage1_physical_weight_dose.py)
+
 ### E121
 
-test_stage1_time_axis_model.py · B 批候选，待审后纳入
+test_stage1_time_axis_model.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/test_stage1_time_axis_model.py`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/test_stage1_time_axis_model.py)
+
 ### E122
 
-verify_stage12_bridge.py · B 批候选，待审后纳入
+verify_stage12_bridge.py · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/verify_stage12_bridge.py`
+
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/verify_stage12_bridge.py)
 
 ### E123
 
@@ -804,15 +898,19 @@ requirements-original.txt · B 批候选，待审后纳入
 
 ### E131
 
-requirements.txt · B 批候选，待审后纳入
+requirements.txt · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/requirements.txt`
 
+[仓库文件](../MultistageNet-Stage1-TeacherBootstrap-share-20260827/requirements.txt)
+
 ### E132
 
-independent_verification.json · C 批候选，待审后纳入
+independent_verification.json · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_entered_floor_v02_time_axis_sensitivity/independent_verification.json`
+
+[仓库汇总](../results/evidence/x07-verification.json)
 
 ### E133
 
@@ -882,9 +980,11 @@ complete.json · C 批候选，待审后纳入
 
 ### E144
 
-contrasts.csv · C 批候选，待审后纳入
+contrasts.csv · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_physical_budget_time_axis_x08/contrasts.csv`
+
+[仓库汇总](../results/evidence/x08-contrasts.csv)
 
 ### E145
 
@@ -912,9 +1012,11 @@ paired_fold_differences.csv · C 批候选，待审后纳入
 
 ### E149
 
-protocol.json · B 批候选，待审后纳入
+protocol.json · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_physical_budget_time_axis_x08/protocol.json`
+
+[仓库文件](../configs/stage1_physical_budget_time_axis_x08/protocol.json)
 
 ### E150
 
@@ -948,9 +1050,11 @@ complete.json · C 批候选，待审后纳入
 
 ### E155
 
-contrasts.csv · C 批候选，待审后纳入
+contrasts.csv · C2 仓库汇总
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_rf_stage_inputs_x09/contrasts.csv`
+
+[仓库汇总](../results/evidence/x09-contrasts.csv)
 
 ### E156
 
@@ -972,9 +1076,11 @@ paired_fold_differences.csv · C 批候选，待审后纳入
 
 ### E159
 
-protocol.json · B 批候选，待审后纳入
+protocol.json · B 批仓库版本
 
 原位置 `MultistageNet-Stage1-TeacherBootstrap-share-20260827/save/analysis/stage1_rf_stage_inputs_x09/protocol.json`
+
+[仓库文件](../configs/stage1_rf_stage_inputs_x09/protocol.json)
 
 ### E160
 
@@ -984,27 +1090,35 @@ metrics.csv · C 批候选，待审后纳入
 
 ### E161
 
-audit_physical_stage3_reachability.py · B 批候选，待审后纳入
+audit_physical_stage3_reachability.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/audit_physical_stage3_reachability.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/audit_physical_stage3_reachability.py)
+
 ### E162
 
-build_dataset_v5_60s.py · B 批候选，待审后纳入
+build_dataset_v5_60s.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/build_dataset_v5_60s.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/build_dataset_v5_60s.py)
+
 ### E163
 
-evaluate_dataset_v5_60s_action_conditional_student.py · B 批候选，待审后纳入
+evaluate_dataset_v5_60s_action_conditional_student.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/evaluate_dataset_v5_60s_action_conditional_student.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/evaluate_dataset_v5_60s_action_conditional_student.py)
+
 ### E164
 
-evaluate_dataset_v5_60s_action_proxy_gates.py · B 批候选，待审后纳入
+evaluate_dataset_v5_60s_action_proxy_gates.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/evaluate_dataset_v5_60s_action_proxy_gates.py`
+
+[仓库文件](../MultistageNet-main%202/analysis/evaluate_dataset_v5_60s_action_proxy_gates.py)
 
 ### E165
 
@@ -1020,33 +1134,43 @@ evaluate_dataset_v5_60s_weak_supervision.py · B 批候选，待审后纳入
 
 ### E167
 
-evaluate_stage3_u23.py · B 批候选，待审后纳入
+evaluate_stage3_u23.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/evaluate_stage3_u23.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/evaluate_stage3_u23.py)
+
 ### E168
 
-run_exp03p_entered_floor.py · B 批候选，待审后纳入
+run_exp03p_entered_floor.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/run_exp03p_entered_floor.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/run_exp03p_entered_floor.py)
+
 ### E169
 
-run_physical_stage3_d13.py · B 批候选，待审后纳入
+run_physical_stage3_d13.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/run_physical_stage3_d13.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/run_physical_stage3_d13.py)
+
 ### E170
 
-run_stage3_u23.py · B 批候选，待审后纳入
+run_stage3_u23.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/run_stage3_u23.py`
 
+[仓库文件](../MultistageNet-main%202/analysis/run_stage3_u23.py)
+
 ### E171
 
-verify_physical_stage3_d13.py · B 批候选，待审后纳入
+verify_physical_stage3_d13.py · B 批仓库版本
 
 原位置 `MultistageNet-main 2/analysis/verify_physical_stage3_d13.py`
+
+[仓库文件](../MultistageNet-main%202/analysis/verify_physical_stage3_d13.py)
 
 ### E172
 
@@ -1170,9 +1294,11 @@ fold_counts.csv · C 批候选，待审后纳入
 
 ### E192
 
-protocol.json · B 批候选，待审后纳入
+protocol.json · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/exp03p_entered_floor_v1/protocol.json`
+
+[仓库文件](../configs/exp03p_entered_floor_v1/protocol.json)
 
 ### E193
 
@@ -1182,9 +1308,11 @@ fold_counts.csv · C 批候选，待审后纳入
 
 ### E194
 
-protocol.json · B 批候选，待审后纳入
+protocol.json · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/exp03p_entered_floor_v1_r2/protocol.json`
+
+[仓库文件](../configs/exp03p_entered_floor_v1_r2/protocol.json)
 
 ### E195
 
@@ -1224,9 +1352,11 @@ pretruth.json · C 批候选，待审后纳入
 
 ### E201
 
-complete.json · C 批候选，待审后纳入
+complete.json · C2 仓库汇总
 
 原位置 `MultistageNet-main 2/save/analysis/stage12_physical_bridge_v1/complete.json`
+
+[仓库汇总](../results/evidence/d13-completion.json)
 
 ### E202
 
@@ -1248,9 +1378,11 @@ complete.json · C 批候选，待审后纳入
 
 ### E205
 
-execution_protocol.json · B 批候选，待审后纳入
+execution_protocol.json · B 批仓库版本
 
 原位置 `MultistageNet-main 2/save/analysis/stage23_d12_r2_full/execution_protocol.json`
+
+[仓库文件](../configs/stage23_d12_r2_full/execution_protocol.json)
 
 ### E206
 
@@ -1266,9 +1398,11 @@ engineering_repair.json · C 批候选，待审后纳入
 
 ### E208
 
-coverage_summary.csv · C 批候选，待审后纳入
+coverage_summary.csv · C2 仓库汇总
 
 原位置 `MultistageNet-main 2/save/analysis/stage3_u23_d15_20261204/run_v2/coverage_summary.csv`
+
+[仓库汇总](../results/evidence/d15-u0-u3-coverage.csv)
 
 ### E209
 
@@ -1278,9 +1412,11 @@ evaluated.json · C 批候选，待审后纳入
 
 ### E210
 
-independent_verification.json · C 批候选，待审后纳入
+independent_verification.json · C2 仓库汇总
 
 原位置 `MultistageNet-main 2/save/analysis/stage3_u23_d15_20261204/run_v2/independent_verification.json`
+
+[仓库汇总](../results/evidence/d15-verification.json)
 
 ### E211
 
@@ -1296,9 +1432,11 @@ pretruth.json · C 批候选，待审后纳入
 
 ### E213
 
-residual_association.csv · C 批候选，待审后纳入
+residual_association.csv · C2 仓库汇总
 
 原位置 `MultistageNet-main 2/save/analysis/stage3_u23_d15_20261204/run_v2/residual_association.csv`
+
+[仓库汇总](../results/evidence/d15-residual-association.csv)
 
 ### E214
 
@@ -1353,3 +1491,8 @@ trainer.py · B 批候选，待审后纳入
 write_results.py · B 批候选，待审后纳入
 
 原位置 `MultistageNet-main 2/utils/write_results.py`
+
+
+## 仓库内的汇总产物
+
+[Stage I、D12、D13、D15 与 Stage IV 的结果文件](../results/evidence/README.md)按 EXP/D 编号列出仓库文件、原位置和源 SHA-256。[论文汇总图](../results/figures/README.md)由列级摘录表重绘。逐样本、逐候选和受控明细继续使用原位置。

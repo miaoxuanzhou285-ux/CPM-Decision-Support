@@ -1,0 +1,6 @@
+{
+  "thresholds": 360,
+  "observation_intervals": 28296,
+  "policy_rows": 245232,
+  "candidate_tail_rows": 3300
+}

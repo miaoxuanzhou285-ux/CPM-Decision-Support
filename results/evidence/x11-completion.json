@@ -1,0 +1,8 @@
+{
+  "new_trajectories": 105,
+  "reused_physical_trajectories": 15,
+  "new_checkpoints": 420,
+  "new_updates": 73920,
+  "neural_prediction_rows": 37728,
+  "tree_predictions": 1179
+}

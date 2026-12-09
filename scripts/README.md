@@ -14,3 +14,5 @@
 | Stage IV 历史 | 主工程 `analysis/evaluate_dataset_v5_60s_stage3_inverse_rationalization.py`、`evaluate_dataset_v5_60s_fill_change_event_io.py` |
 
 多个入口默认使用原工程的 `save/analysis/` 子目录写结果，有些不接受任意输出目录。重跑前按各原报告核对命令及先后顺序。
+
+查阅 [B 批实际纳入范围及尚缺依赖](../docs/B_PROVENANCE.md)。

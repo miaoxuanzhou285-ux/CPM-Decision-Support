@@ -19,7 +19,7 @@ Sparse-supervision learning and reliable decision support for continuous pharmac
 ## 从哪里开始读
 
 - [项目状态](docs/PROJECT_STATUS.md) · [研究决策](docs/RESEARCH_DECISIONS.md) · [实验计划](docs/EXPERIMENT_PLAN.md) · [论文状态](docs/THESIS_STATUS.md)
-- [核心研究报告](docs/reports/README.md)
+- [核心研究报告](docs/reports/README.md) · [实验汇总与核验](results/evidence/README.md) · [论文汇总图](results/figures/README.md)
 - [背景材料](docs-background/README.md) · [证据索引](docs/EVIDENCE_INDEX.md) · [目录映射](docs/DIRECTORY_MAP.md) · [协作规则](AGENTS.md)
 
 ## 目录

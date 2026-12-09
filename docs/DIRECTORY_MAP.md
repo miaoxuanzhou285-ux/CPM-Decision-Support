@@ -17,3 +17,13 @@
 | 06_文献资料/、07_培养流程附件/、临时目录 | docs-background/ 或本地 | 可核实出处入索引；第三方全文、个人材料、缓存本地保留 |
 
 [证据索引](EVIDENCE_INDEX.md) · [环境与复现](REPRODUCIBILITY.md)
+
+## 背景资料与导师会议
+
+| 原科研工作区位置 | 共享位置 | 范围 |
+|---|---|---|
+| 00_项目说明/ 的开题终版与 Roadmap 0815 | [背景材料索引](../docs-background/README.md) · [研究基线](../docs-background/RESEARCH_BASELINE.md) | 阅读版和哈希，含个人信息或待授权原件继续受控。 |
+| 07_培养流程附件/开题材料/ | [开题评审意见](../docs-background/Proposal_Review_Feedback.md) | 作者提供的原句和已核出处，签署表件留原档。 |
+| 06_文献资料/、01_汇报论文成品/、原开题参考文献 | [文献知识库](../docs-background/literature/README.md) | 题录、阅读状态、单一主要归类及原文路径；全文按原权限访问。 |
+| 00_项目说明/meetings/ | [导师会议](meetings/README.md) | 已审反馈与研究者整理。 |
+| 00_项目说明/research-background/ | docs-background/ | 本地索引及共享阅读版从原工作区同步。 |

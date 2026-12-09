@@ -10,6 +10,6 @@
 | 4 | 开题答辩过程记录表，1 页 | `07_培养流程附件/开题材料/附件 南方科技大学学术学位研究生开题报告答辩过程记录表.pdf` | `5a0aafff172ef8518ce7246288bb07abdf55c4b0cf3268d34e2f871e0788e911` | 查见 2026-08-27 答辩日期；表件留原档。 |
 
 - [研究基线、H1–H5 与差异](RESEARCH_BASELINE.md) · [开题评审意见及响应](Proposal_Review_Feedback.md)
-- [导师会议反馈](../docs/meetings/2026-12-08-supervisor-meeting.md)
+- [参考文献知识库](literature/README.md) · [导师会议反馈](../docs/meetings/2026-12-08-supervisor-meeting.md)
 
 开题申请初稿、逻辑与语言修订稿和渲染缓存保留其历史用途。版本识别依据封面、§4.6、文档引用与内容 SHA-256。拟议的 Thesis_Proposal_Final.pdf 和 Research_Roadmap_0815.pdf 待确认分享范围之后再登记共享版本。

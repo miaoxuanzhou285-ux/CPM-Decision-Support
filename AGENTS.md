@@ -6,7 +6,7 @@ A 批仓库阅读版，原规则日期为 2026-11-30（北京时间）。科研�
 
 ## 研究背景与文献
 
-研究路线、承诺及 H1–H5 以开题报告终版为准，Research Roadmap 补充方法与实验设计。开题评审和导师反馈用于定位缺口，已确认调整写入 RESEARCH_DECISIONS.md。涉及理论、文献或方法时，通过 [背景索引](docs-background/README.md) 找到对应原始出处，按需回读并记录所查章节。阅读状态按实际范围写明，题录、摘要和 AI 摘要均只用于定位后续原文阅读。
+研究路线、承诺及 H1–H5 以开题报告终版为准，Research Roadmap 补充方法与实验设计。开题评审和导师反馈用于定位缺口，已确认调整写入 RESEARCH_DECISIONS.md。涉及理论、文献或方法时，通过 [背景索引](docs-background/README.md) 找到对应原始出处，按需回读并记录所查章节。文献版本、笔记和阅读状态见 [文献索引](docs-background/literature/LITERATURE_INDEX.md)。阅读状态按实际范围写明，题录、摘要和 AI 摘要均只用于定位后续原文阅读。
 
 ## 每次会话的读取顺序
 

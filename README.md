@@ -40,7 +40,7 @@ Sparse-supervision learning and reliable decision support for continuous pharmac
 
 ## 研究依据
 
-- [开题报告终版与 Research Roadmap 的版本及查阅方式](docs-background/README.md)
+- [开题报告终版与 Research Roadmap 的版本及查阅方式](docs-background/README.md) · [参考文献知识库](docs-background/literature/README.md)
 - [研究基线与 H1–H5](docs-background/RESEARCH_BASELINE.md) · [开题评审意见及响应](docs-background/Proposal_Review_Feedback.md) · [导师会议反馈](docs/meetings/README.md)
 
 ## 从哪里开始读

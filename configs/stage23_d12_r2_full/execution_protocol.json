@@ -1,0 +1,21 @@
+{
+  "base": "90acf5ad35e8228a84959e22a5b9bc10c262c7517256acb098d6a53ab2e7a6c1",
+  "roles": "ed81677e79ce3c39c943a3d2687db6d5529a6be5f3345f3c96517287f6cda5f8",
+  "scope": "D12; five folds and three seeds; U0/U1 only; same-source exploratory",
+  "code": {
+    "run_stage23_d12.py": "d32cd928548b0118ef88850486382b57d8d9a23b9694ea8e5feeb3687280542e",
+    "summarize_stage23_d12.py": "03d0fe405d2aa9868d75d6dcb5f43d3a189360a096ca30796a046306f8ef5b35"
+  },
+  "python": "3.12.7",
+  "torch": "2.9.1+cpu",
+  "sklearn": "1.8.0",
+  "test_order": "checked training manifest + independent replay + checked calibration manifest before Test read",
+  "analysis": {
+    "bootstrap": "10000 paired Batch_ID draws, percentile 95% descriptive, seed 1203",
+    "H3 residual": "fold reference joint q95 high/low; overall and within-fold rank Spearman; equal-Batch bootstrap",
+    "H4": "same Test keys for all cells; same eligible candidate pool, same movement cost; report support layers",
+    "robust": "for each alpha and cell, argmin Q + interval halfwidth + .25*movement_scaled",
+    "missing": "include acceptance denominators, omit unavailable outcomes from estimates and report common subsets"
+  },
+  "u3_note": "Validation family spread q90 is a pending simplification versus Fit inner out-of-fold spread estimation"
+}

@@ -11,3 +11,5 @@
 | EXP-05Q | 主工程 `save/analysis/dataset_v5_60s_stage3_inverse_rationalization_formal_protocol.json`、`dataset_v5_60s_fill_change_event_io_formal_protocol.json` |
 
 Stage I 拟用方案 B 由原报告和 X10/X11 配置追溯，仍待导师确认。新增实验先冻结角色、唯一变化、评价与容差，单独编号并对应输出版本。
+
+[冻结配置原路径、实际仓库文件、保全状态和 SHA-256](RESTORE_MANIFEST.md)

@@ -1,0 +1,162 @@
+{
+  "id": "EXP-03P-v1",
+  "decision": "D12 2026-12-03",
+  "evidence": "same-source exploratory",
+  "cohort": [
+    393,
+    67
+  ],
+  "outer_folds": 5,
+  "calibration_batches_per_fold": 14,
+  "roles": "retain original test and validation, reassign first 14 original Fit batches by SHA256",
+  "role_hash_key": "EXP-03P-v1|{fold}|{Batch_ID}",
+  "anchor": "T=floor_minute(Entered_Time), tau=T-60s; left closed, right open",
+  "feeder": {
+    "features": [
+      "Feature_API_Ratio_f",
+      "Massflow PD 3_f",
+      "Net Weight PD3_f",
+      "Screw RPM PD3_f",
+      "Total_Massflow_f"
+    ],
+    "bucket_offsets_min": [
+      -15,
+      -3
+    ]
+  },
+  "blender": {
+    "features": [
+      "Blend Potency Blender 1_b",
+      "Blend Potency Blender 2_b",
+      "Massflow Blender 1_b",
+      "Massflow Blender 2_b"
+    ],
+    "bucket_offsets_min": [
+      -14,
+      -2
+    ]
+  },
+  "action": {
+    "feature": "Compression cycle fill depth_p",
+    "previous_bucket": -2,
+    "observed_bucket": -1,
+    "previous_role": "hold and movement",
+    "observed_role": "historical action only"
+  },
+  "availability": "research assumes closed bucket available; latency, command and sampling time unverified",
+  "supervision": "real only",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "families": [
+    "rf",
+    "hgb",
+    "action_stage"
+  ],
+  "tree_factory": "legacy action_proxy_gates.tree_model",
+  "state_only_diagnostics": [
+    "rf",
+    "hgb"
+  ],
+  "selection": "unweighted mean prediction across available seeds per family; on Validation choose first RF/HGB/Student within 0.01 kp of best equal-Batch MAE",
+  "student": {
+    "epochs": 80,
+    "patience": 12,
+    "hidden": 32,
+    "action_hidden": 16,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "early_stop": "earliest minimum Validation equal-Batch MAE in kp"
+  },
+  "candidate": {
+    "K": 30,
+    "grid": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "local_band": [
+      0.05,
+      0.95
+    ],
+    "hold": "include a_prev if inside band",
+    "dedup_decimals": 10,
+    "eligible": "local band and state distance <= Fit leave-batch q95",
+    "joint_distance_tail": "diagnostic only, not a filter",
+    "tie": "minimum movement then action value"
+  },
+  "distances": "mean-impute, z-scale state on Fit; divide L2 by sqrt(117); action divided by max(Fit IQR, .01mm); minimum joint norm over one Fit row; dgroup nearest Fit batch centroid",
+  "objective": {
+    "reference_kp": 14.5,
+    "reference_provenance": "legacy centering and candidate default, experimental reference",
+    "movement_coefficient_kp": 0.25,
+    "local_iqr_floor_mm": 0.01,
+    "strategies": [
+      "Historical",
+      "Hold",
+      "Random Local",
+      "Pure Nominal",
+      "Penalized Nominal"
+    ],
+    "random_key": "SHA256 of fold|tablet_label_id, first 8 bytes mod eligible count"
+  },
+  "diagnostics": {
+    "near_constant_range_kp": 0.01,
+    "numerical_constant_range_kp": 1e-06,
+    "rank": "pairwise Spearman midranks of candidate tracking loss, undefined for constant ranks",
+    "inference_dtype": "float32",
+    "inference_tolerance_kp": 1e-05
+  },
+  "calibration": {
+    "alpha_primary": 0.1,
+    "alpha_secondary": 0.2,
+    "rank": "ceil((n+1)*(1-alpha)); +inf if rank>n",
+    "scales": {
+      "U0": "1",
+      "U1": "dT / Fit leave-batch q90 dT",
+      "U2": "U1 + dgroup / Fit leave-batch q90 dgroup",
+      "U3": "U2 + family range / Validation observed-action q90 family range, freeze before Calibration"
+    },
+    "scales_order": [
+      "U0",
+      "U1",
+      "U2",
+      "U3"
+    ],
+    "component_floor": 0.01,
+    "effective_scale_floor": 0.05,
+    "restore": "same effective scale for score denominator and half-width multiplier",
+    "four_cells": [
+      "U0 pooled",
+      "U0 batch_max",
+      "U1 pooled",
+      "U1 batch_max"
+    ],
+    "robust": "max endpoint tracking error + same movement penalty"
+  },
+  "smoke": {
+    "fold": 1,
+    "seed": 0,
+    "label_roles": [
+      "fit",
+      "validation"
+    ],
+    "calibration": "synthetic only"
+  },
+  "sha256": {
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827\\save\\analysis\\stage1_entered_floor_v02\\cohort_audit.csv": "61f81c52e17e0f5032a3224779ebe63b44451b8a1576447ba071f4058cdbe8e0",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827\\save\\analysis\\stage1_entered_floor_v02\\fold_assignment.csv": "9e4710b4b9281642f16fe43ab6a29604b44a2a5db183d7bbc517687b5f5309a4",
+    "MultistageNet-main 2\\dataset_v5_60s\\machine_60s_no_rtd.csv": "a9b60e4e6fbad37db19218724e15a859c701b2a801fec5606d4641023d8b20ef",
+    "MultistageNet-main 2\\analysis\\run_exp03p_entered_floor.py": "862f34ef47fef66a2daf8a1061ea484107fe1220c1d3e33155b7f6ad2fd510eb",
+    "MultistageNet-main 2\\analysis\\evaluate_dataset_v5_60s_action_conditional_student.py": "0194ba899d58b4730c85148424387b94b18bc13133557635123c42c1a3e86318",
+    "MultistageNet-main 2\\analysis\\evaluate_dataset_v5_60s_action_proxy_gates.py": "4b6e0c3f875b96affd917c6f1457a6a426bafb61ce311ce031836495071744b7",
+    "MultistageNet-main 2\\save\\analysis\\exp03p_entered_floor_v1\\fold_roles.csv": "ed81677e79ce3c39c943a3d2687db6d5529a6be5f3345f3c96517287f6cda5f8",
+    "MultistageNet-main 2\\save\\analysis\\exp03p_entered_floor_v1\\fold_counts.csv": "083625f06120f04bbd1610c9bb2252c1546518ba89432b7e9eae3702e415ae4a"
+  }
+}

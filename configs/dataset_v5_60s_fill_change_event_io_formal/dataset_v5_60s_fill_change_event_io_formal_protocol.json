@@ -1,0 +1,35 @@
+{
+  "stage": "event-based inverse-optimization-inspired qualification",
+  "primary": "clean_0p05 balanced change/hold decisions",
+  "features": {
+    "Q": "absolute three-model predicted Hardness deviation",
+    "M": "absolute candidate Fill delta / fit-local delta IQR",
+    "R": "three-model prediction range"
+  },
+  "theta_fit": "batch-balanced calibration regret; nonnegative simplex grid",
+  "test": "outer-test event/hold decisions; same supported candidate records for all methods",
+  "frozen_go_rule": "change regret and top2 each beat movement/equal/random in >=4/5 folds; all-regret same in >=4/5; Q dominant >=8/15; theta_Q>=.1 in >=10/15; >=30 test batches and >=30 increase/decrease seed-records; all required",
+  "claim_boundary": "event-proxy rationalization only; no causal effect, command semantics, policy value, executable action, formal CIO, MPC, or control",
+  "parameters": {
+    "source_tag": "formal",
+    "result_tag": "formal",
+    "theta_step": 0.01,
+    "random_draws": 500
+  },
+  "result": {
+    "verdict": "NO_GO_EVENT_STAGE3B",
+    "primary_spec": "clean_0p05",
+    "change_regret_fold_wins_vs_movement_equal_random": 5,
+    "change_top2_fold_wins_vs_movement_equal_random": 3,
+    "all_regret_fold_wins_vs_movement_equal_random": 4,
+    "dominant_counts": {
+      "Q": 10,
+      "M": 0,
+      "R": 5
+    },
+    "theta_Q_ge_0p10": 15,
+    "unique_test_batches": 47,
+    "test_change_seed_records_increase": 110,
+    "test_change_seed_records_decrease": 100
+  }
+}

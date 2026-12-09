@@ -1,0 +1,326 @@
+{
+  "version": "stage1_entered_floor_v02",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.9.1+cpu",
+  "sklearn": "1.8.0",
+  "pandas": "2.3.3",
+  "numpy": "2.2.6",
+  "files_sha256": {
+    "dataset_v5_60s\\hardness_anchor_entered_shifted.csv": "4b8a3b2c55ee54a5e1340e65d131cbd49491aa32ed0372e8b4d5ab954b3a352a",
+    "dataset_v5_60s\\machine_60s_no_rtd.csv": "a9b60e4e6fbad37db19218724e15a859c701b2a801fec5606d4641023d8b20ef",
+    "dataset_v5_60s\\feature_spec_v5_60s.json": "7e58bf728c021536dddac7855e54a20c16178921d372341ba12addb5758b548d",
+    "analysis\\run_stage1_entered_floor.py": "21d4378b8b7acb51c11b5086c2e411659868f0183489bf941059f072d6a704df",
+    "analysis\\evaluate_dataset_v5_60s_weak_supervision.py": "cc34f8fb417a9e65c8e4f77ca049fec9f8561a334dbc6044bc6b0e7df1f399e8",
+    "analysis\\evaluate_dataset_v5_60s_student_structure_decision.py": "3120f7a4659c6253d5410be582b9a43c33395fe838dca461b942163cea108329",
+    "model\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "model\\layers\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "model\\layers\\Attention.py": "7614b950a18ec57e38e07cbdadb1e57546edccbbf61a79fb579087506acd3a68",
+    "model\\layers\\DepthwiseDilatedConv.py": "226d2c418f3ea7d53ab2edc7a97d8a36f782dc65a23c0d6789a48e9c61e16b37",
+    "model\\layers\\GatedMechanism.py": "48983985e41dce910a091dbd8f6ba6b055141d90278ce9dac1ffc4087d17a5d5",
+    "model\\layers\\PositionalEncoding.py": "1e37e42d115a52453e6556ebc1453552139449d9cb0855b47ae729318bc8a543",
+    "model\\MultistageNet.py": "f296f217522eee4f31b3d467ba77c6bc282f9b1fd74279b4920e838fd6e15a2b"
+  },
+  "labels": "original Entered_Time; exact floor minute grid; no CU data loaded",
+  "seq_len": 13,
+  "rt_d_seconds": {
+    "Stage1": 180,
+    "Stage2": 60,
+    "Stage3": 60
+  },
+  "rows": 393,
+  "batches": 67,
+  "outer_folds": 5,
+  "fit_validation_scheme": "first GroupKFold(4) split of outer train",
+  "teacher_cross_fit_folds": 4,
+  "bootstrap_replicates_per_crossfit_fold": 30,
+  "trees_per_rf": 300,
+  "teacher_seed": 20260710,
+  "optimizer_seeds": [
+    0,
+    1,
+    2
+  ],
+  "grouping_seeds": [
+    20260710,
+    20260711,
+    20260712,
+    20260713,
+    20260714
+  ],
+  "primary_conditions": [
+    "real_only",
+    "gate_and_downweight"
+  ],
+  "exploratory_conditions": [
+    "plain_pseudo",
+    "gate_only",
+    "downweight_only"
+  ],
+  "pseudo_pool_max": 3000,
+  "validation_loss": "pooled standardized real-label MSE",
+  "max_epochs": 80,
+  "patience": 12,
+  "batch_size_real_and_pseudo": 32,
+  "learning_rate": 0.0015,
+  "weight_decay": 0.0001,
+  "threshold_quantiles": [
+    0.75,
+    0.75
+  ],
+  "pseudo_base_weight": 0.5,
+  "preprocessing": "fit_real_only_mean_impute_and_standard_scale; target fit-real mean/std; Teacher preprocess per resample",
+  "pseudo_sampling": "uniform candidate without replacement up to 3000; per-step distinct sample when pool >=32, repeats across steps",
+  "confidence_interval": "batch-paired percentile bootstrap, 10000 draws, fixed seed 20261124, descriptive",
+  "primary_h2": "Physical minus arithmetic mean of five separate Random-group errors; not prediction ensemble",
+  "practical_effect_threshold_delta": null,
+  "maximum_batch_deterioration_tau": null,
+  "model_design": {
+    "physical": {
+      "variables": {
+        "Stage1": [
+          "Feature_API_Ratio_f",
+          "Massflow PD 3_f",
+          "Net Weight PD3_f",
+          "Screw RPM PD3_f",
+          "Total_Massflow_f"
+        ],
+        "Stage2": [
+          "Blend Potency Blender 1_b",
+          "Blend Potency Blender 2_b",
+          "Massflow Blender 1_b",
+          "Massflow Blender 2_b"
+        ],
+        "Stage3": [
+          "Compression cycle fill depth_p",
+          "Ejection force tablet_p",
+          "Main compression force_p",
+          "Pre-compression force_p"
+        ]
+      },
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "parameter_count": 83513
+    },
+    "single_stream": {
+      "parameter_count": 86977,
+      "width": 96
+    },
+    "flat_mlp": {
+      "parameter_count": 83461,
+      "width": 214
+    },
+    "random_20260710": {
+      "variables": {
+        "Stage1": [
+          "Feature_API_Ratio_f",
+          "Massflow Blender 1_b",
+          "Massflow PD 3_f",
+          "Blend Potency Blender 2_b",
+          "Blend Potency Blender 1_b"
+        ],
+        "Stage2": [
+          "Net Weight PD3_f",
+          "Pre-compression force_p",
+          "Total_Massflow_f",
+          "Compression cycle fill depth_p"
+        ],
+        "Stage3": [
+          "Massflow Blender 2_b",
+          "Main compression force_p",
+          "Ejection force tablet_p",
+          "Screw RPM PD3_f"
+        ]
+      },
+      "permutation": [
+        0,
+        7,
+        1,
+        6,
+        5,
+        2,
+        12,
+        4,
+        9,
+        8,
+        11,
+        10,
+        3
+      ],
+      "parameter_count": 83513
+    },
+    "random_20260711": {
+      "variables": {
+        "Stage1": [
+          "Massflow PD 3_f",
+          "Screw RPM PD3_f",
+          "Massflow Blender 2_b",
+          "Blend Potency Blender 1_b",
+          "Compression cycle fill depth_p"
+        ],
+        "Stage2": [
+          "Pre-compression force_p",
+          "Main compression force_p",
+          "Total_Massflow_f",
+          "Blend Potency Blender 2_b"
+        ],
+        "Stage3": [
+          "Massflow Blender 1_b",
+          "Feature_API_Ratio_f",
+          "Net Weight PD3_f",
+          "Ejection force tablet_p"
+        ]
+      },
+      "permutation": [
+        1,
+        3,
+        8,
+        5,
+        9,
+        12,
+        11,
+        4,
+        6,
+        7,
+        0,
+        2,
+        10
+      ],
+      "parameter_count": 83513
+    },
+    "random_20260712": {
+      "variables": {
+        "Stage1": [
+          "Compression cycle fill depth_p",
+          "Massflow PD 3_f",
+          "Blend Potency Blender 1_b",
+          "Ejection force tablet_p",
+          "Screw RPM PD3_f"
+        ],
+        "Stage2": [
+          "Massflow Blender 2_b",
+          "Main compression force_p",
+          "Feature_API_Ratio_f",
+          "Net Weight PD3_f"
+        ],
+        "Stage3": [
+          "Pre-compression force_p",
+          "Blend Potency Blender 2_b",
+          "Total_Massflow_f",
+          "Massflow Blender 1_b"
+        ]
+      },
+      "permutation": [
+        9,
+        1,
+        5,
+        10,
+        3,
+        8,
+        11,
+        0,
+        2,
+        12,
+        6,
+        4,
+        7
+      ],
+      "parameter_count": 83513
+    },
+    "random_20260713": {
+      "variables": {
+        "Stage1": [
+          "Net Weight PD3_f",
+          "Massflow PD 3_f",
+          "Screw RPM PD3_f",
+          "Pre-compression force_p",
+          "Main compression force_p"
+        ],
+        "Stage2": [
+          "Compression cycle fill depth_p",
+          "Blend Potency Blender 2_b",
+          "Massflow Blender 2_b",
+          "Blend Potency Blender 1_b"
+        ],
+        "Stage3": [
+          "Total_Massflow_f",
+          "Ejection force tablet_p",
+          "Feature_API_Ratio_f",
+          "Massflow Blender 1_b"
+        ]
+      },
+      "permutation": [
+        2,
+        1,
+        3,
+        12,
+        11,
+        9,
+        6,
+        8,
+        5,
+        4,
+        10,
+        0,
+        7
+      ],
+      "parameter_count": 83513
+    },
+    "random_20260714": {
+      "variables": {
+        "Stage1": [
+          "Ejection force tablet_p",
+          "Massflow PD 3_f",
+          "Blend Potency Blender 1_b",
+          "Main compression force_p",
+          "Pre-compression force_p"
+        ],
+        "Stage2": [
+          "Net Weight PD3_f",
+          "Massflow Blender 1_b",
+          "Feature_API_Ratio_f",
+          "Massflow Blender 2_b"
+        ],
+        "Stage3": [
+          "Blend Potency Blender 2_b",
+          "Total_Massflow_f",
+          "Compression cycle fill depth_p",
+          "Screw RPM PD3_f"
+        ]
+      },
+      "permutation": [
+        10,
+        1,
+        5,
+        11,
+        12,
+        2,
+        7,
+        0,
+        8,
+        6,
+        4,
+        9,
+        3
+      ],
+      "parameter_count": 83513
+    }
+  },
+  "manifest_sha256": {
+    "cohort_audit.csv": "61f81c52e17e0f5032a3224779ebe63b44451b8a1576447ba071f4058cdbe8e0",
+    "fold_assignment.csv": "9e4710b4b9281642f16fe43ab6a29604b44a2a5db183d7bbc517687b5f5309a4"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "version": "stage12_physical_bridge_v1",
+  "decision": "D13 / D12 roles",
+  "scope": "same-source exploratory",
+  "structure": "time-axis corrected 2-stage Physical; Linear(1,32) Fill added after fusion before original regressor",
+  "parameters_registered_expected": 46777,
+  "parameters_forward_expected": 42553,
+  "fit": "same fresh state/RNG and real indices within fold/seed; 704 updates; 32 true + 32 pseudo in augmented only",
+  "optimizer": {
+    "class": "Adam",
+    "lr": 0.0015,
+    "weight_decay": 0.0001
+  },
+  "checkpoint": "fixed704 primary; every 8 validation earliest min batch MAE secondary",
+  "teacher": "four nonoverlapping Batch crossfit targets; 30 Batch resamples per inner fold; median 60 member predictions",
+  "teacher_deployment": "arithmetic average of four inner ensembles' 60-member medians; train on corresponding inner complement only",
+  "pseudo_gate": "pooled Fit-only out-of-fold disagreement q75 and spread q75; w=.5/(1+(spread/median_kept_spread)^2)",
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "fit_label_roles": [
+    "fit",
+    "validation"
+  ],
+  "test_order": "independent replay and immutable candidate scoring/selection manifest precede Test truth",
+  "candidate": "unchanged D12 keys, movement/support/objective and tie order; independently optimized per family",
+  "cross_score": "each evaluator relative to its own historical action; positive direction >0 kp; report both Q and penalized cost",
+  "descriptive": {
+    "bootstrap_draws": 10000,
+    "batch_seed": 1203,
+    "strata": "D12 joint tail; realized move and grid span strata from Fit or predeclared engineering diagnostic cutoffs (.05,.5) and (.25,1) mm",
+    "case_limit": 10
+  },
+  "synthetic": "CPU float32; interaction over 160 synthetic Adam steps only; loss ratio <.65; tolerance 1e-5 kp",
+  "D03": "practical improvement / worst deterioration thresholds unconfirmed",
+  "StageIII": "model-specific Calibration residuals required; this run does not read Calibration truth",
+  "source_hashes": {
+    "MultistageNet-main 2/analysis/run_exp03p_entered_floor.py": "d579eec16317981790b596497792d4cefb1c504fc3fb90fc23cf2a37642b4ada",
+    "MultistageNet-main 2/analysis/run_stage23_d12.py": "fd78c44e001d20672eb8d06402c1d7b2487f6a92866e78cebbb91fffe660c683",
+    "MultistageNet-main 2/save/analysis/exp03p_entered_floor_v1_r2/fold_roles.csv": "ed81677e79ce3c39c943a3d2687db6d5529a6be5f3345f3c96517287f6cda5f8",
+    "MultistageNet-main 2/save/analysis/exp03p_entered_floor_v1_r2/protocol.json": "90acf5ad35e8228a84959e22a5b9bc10c262c7517256acb098d6a53ab2e7a6c1",
+    "MultistageNet-main 2/save/analysis/stage23_d12_r2_full/candidates_blind.csv": "57cc736a889f126162fcb165d615827df92ad256e4aeeb2a39a2358887133436",
+    "MultistageNet-main 2/save/analysis/stage23_d12_r2_full/complete.json": "9a93c54637333ef8a15ebffda927a56656843d75a4d37638a0cdfd8f5b8b101b",
+    "MultistageNet-main 2/save/analysis/stage23_d12_r2_full/h3_strategies.csv": "e98fdc7457a6bdd0ae611745634f3ed9233e1e98208219b3169687d5c1d21964",
+    "MultistageNet-main 2/save/analysis/stage23_d12_r2_full/predictions_blind.csv": "6088596a1f84dda42832c7dc289d0fb4b05f117160aaf5af742f12159b3a54c3",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/action_conditional_physical.py": "71372cf88094051f0e07e0b1af034be290aa42c4e0ad8d40c83185bd4dbdbd58",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/evaluate_dataset_v5_60s_student_structure_decision.py": "3120f7a4659c6253d5410be582b9a43c33395fe838dca461b942163cea108329",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/evaluate_dataset_v5_60s_weak_supervision.py": "cc34f8fb417a9e65c8e4f77ca049fec9f8561a334dbc6044bc6b0e7df1f399e8",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage12_bridge.py": "354985ee986642eb6f934adb0564bc3ff45eb1ca4f189916b1230e7609e4b6a2",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/run_stage1_entered_floor.py": "21d4378b8b7acb51c11b5086c2e411659868f0183489bf941059f072d6a704df",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/stage1_time_axis_model.py": "824d11cf80df7ae14462766239bb09c1f01ab0bb626476a48c362ddd81c5dcf5",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/summarize_stage12_bridge.py": "ae87e32a33a502b5aac96eb486419cc99a399d358bb0fb10e9eabaae56eac240",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/Attention.py": "7614b950a18ec57e38e07cbdadb1e57546edccbbf61a79fb579087506acd3a68",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/DepthwiseDilatedConv.py": "226d2c418f3ea7d53ab2edc7a97d8a36f782dc65a23c0d6789a48e9c61e16b37",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/GatedMechanism.py": "48983985e41dce910a091dbd8f6ba6b055141d90278ce9dac1ffc4087d17a5d5",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/PositionalEncoding.py": "1e37e42d115a52453e6556ebc1453552139449d9cb0855b47ae729318bc8a543",
+    "MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/MultistageNet.py": "f296f217522eee4f31b3d467ba77c6bc282f9b1fd74279b4920e838fd6e15a2b"
+  }
+}

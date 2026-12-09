@@ -1,3 +1,6 @@
 # Frozen project files are verified byte-for-byte by protocol manifests.
 "/MultistageNet-main 2/**" -text
 /MultistageNet-Stage1-TeacherBootstrap-share-20260827/** -text
+
+# Preserve authoritative bytes in shared frozen JSON copies.
+/configs/**/*.json -text

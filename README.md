@@ -33,6 +33,8 @@ Sparse-supervision learning and reliable decision support for continuous pharmac
 
 ## 复现
 
-可审阅研究进度、核心报告、环境声明和证据来源。B 批待纳入代码与冻结配置，C 批待审结果。真实数据训练与回放需要授权 MSD 数据、对应派生表、折内角色和独立存档。[数据来源与恢复](data/README.md) · [环境与复现](docs/REPRODUCIBILITY.md)
+可审阅研究进度、核心报告、环境声明和证据来源。B 批纳入了经审查的课题脚本和冻结配置，部分上游依赖留在受控存档。真实数据训练与回放需要授权 MSD 数据、对应派生表、折内角色和独立存档。[数据来源与恢复](data/README.md) · [环境与复现](docs/REPRODUCIBILITY.md)
 
 仓库组织参考 [Meeting-Game](https://github.com/Muilrz/Meeting-Game)。
+
+[代码来源与纳入记录](docs/B_PROVENANCE.md) · [增量同步](docs/SYNC.md)

@@ -1,0 +1,40 @@
+{
+  "dataset": "dataset_v5_60s; strictly same-batch matched labels",
+  "outer_evaluation": "GroupKFold(Batch_ID), 5 folds x requested seeds",
+  "inner_partition": "disjoint fit/validation/calibration batches; validation only for neural early stopping; calibration only for conformal residuals",
+  "state": "Stage1/Stage2 histories only",
+  "action_proxy": "single Fill Depth t=-60s historical proxy through a separate port; not a confirmed command/setpoint",
+  "models": [
+    "HGB",
+    "RF",
+    "Action-Conditional Stage student"
+  ],
+  "candidate_support": "fit-only nearest-state local observed actions, quantile candidates; observed action must lie in local q05-q95 and context inside fit q95",
+  "conformal": "finite-sample split-conformal marginal intervals on observed calibration actions; candidate-local kNN residual widths are uncertainty indicators, not counterfactual coverage guarantees",
+  "reject": "support, candidate-local uncertainty, three-model spread, and direction-consensus gates",
+  "claim_boundary": "research-only model-conditional candidate ranking; no causal effect, policy value, optimal setting, executable recommendation, CIO, MPC, or control claim",
+  "parameters": {
+    "seq_len": 13,
+    "seeds": "0,1,2",
+    "folds": "",
+    "weak_weight": 0.2,
+    "pseudo_weight": 0.5,
+    "confidence_quantile": 0.75,
+    "max_pseudo_windows": 3000,
+    "epochs": 80,
+    "patience": 12,
+    "local_neighbors": 30,
+    "conformal_neighbors": 20,
+    "quantiles": "0.1,0.3,0.5,0.7,0.9",
+    "alpha": 0.1,
+    "support_quantile": 0.95,
+    "action_support_low": 0.05,
+    "action_support_high": 0.95,
+    "disagreement_quantile": 0.9,
+    "uncertainty_quantile": 0.9,
+    "move_weight": 0.25,
+    "disagreement_weight": 1.0,
+    "uncertainty_weight": 0.5,
+    "result_tag": "formal"
+  }
+}

@@ -24,17 +24,56 @@ Sparse-supervision learning and reliable decision support for continuous pharmac
 
 ## 目录
 
-| 路径 | A 批内容 |
+| 路径 | 目录说明 |
 |---|---|
-| docs/、docs-background/ | 管理文档、证据与背景索引 |
-| src/、scripts/、tests/ | 代码、运行脚本及验收的原路径索引 |
-| configs/、data/、results/ | 冻结协议、数据来源及关键结果索引 |
-| thesis/、archive/ | 写作和历史材料入口 |
+| `docs/` | 研究状态、实验计划、研究决策、核心报告及证据索引 |
+| `docs-background/` | 研究背景、开题报告、导师路线图及文献索引 |
+| `MultistageNet-main 2/` | 数据处理、严格预动作代理、候选优化、共形校准及逆优化资格检验 |
+| `MultistageNet-Stage1-TeacherBootstrap-share-20260827/` | Bootstrap 监督增强、工艺结构对照、机制分析及结构代理桥接 |
+| `configs/` | 冻结实验协议、参数配置及配置恢复清单 |
+| `data/` | 数据来源、授权说明及数据恢复指引 |
+| `results/evidence/` | 核心实验汇总结果及核验记录 |
+| `results/figures/` | 论文汇总图表 |
+| `src/` | 核心代码索引 |
+| `scripts/` | 实验运行入口及使用说明 |
+| `tests/` | 模型正确性及实验验收说明 |
+| `thesis/` | 论文写作材料索引 |
+| `archive/` | 历史实验及受控存档索引 |
 
-## 复现
+## 实验环境与复现说明
 
-可审阅研究进度、核心报告、环境声明和证据来源。B 批纳入了经审查的课题脚本和冻结配置，部分上游依赖留在受控存档。真实数据训练与回放需要授权 MSD 数据、对应派生表、折内角色和独立存档。[数据来源与恢复](data/README.md) · [环境与复现](docs/REPRODUCIBILITY.md)
+### 实验环境
 
-仓库组织参考 [Meeting-Game](https://github.com/Muilrz/Meeting-Game)。
+- Operating System: Windows 11
+- Python: 3.12.7
+- Computing Device: CPU
+- Main Libraries: PyTorch、scikit-learn、NumPy、pandas、SciPy、Matplotlib
 
-[代码来源与纳入记录](docs/B_PROVENANCE.md) · [增量同步](docs/SYNC.md)
+具体依赖版本见 [requirements.txt](requirements.txt)。
+
+### 实验复现
+
+本仓库包含经审查的实验代码、冻结配置、核心研究报告、实验汇总结果及核验记录，支持研究方法审阅、实验协议追溯和结果分析。
+
+实验入口及相关说明：
+
+- [实验运行入口](scripts/README.md)
+- [环境配置与复现指南](docs/REPRODUCIBILITY.md)
+- [冻结实验配置](configs/README.md)
+- [配置恢复清单](configs/RESTORE_MANIFEST.md)
+- [数据来源与恢复说明](data/README.md)
+- [实验结果与核验记录](results/evidence/README.md)
+
+### 复现边界
+
+受数据授权及第三方代码许可限制，部分上游模型依赖、MSD 原始数据、处理数据、逐样本实验产物及模型检查点未纳入本仓库。
+
+完整实验复现需要恢复相应授权数据、冻结配置及相关依赖。目前尚未完成独立环境下的端到端复现验收。
+
+## 项目维护
+
+- [科研协作规范](AGENTS.md)
+- [代码来源与许可说明](docs/UPSTREAM.md)
+- [代码来源与纳入记录](docs/B_PROVENANCE.md)
+- [科研证据索引](docs/EVIDENCE_INDEX.md)
+- [增量同步与版本维护](docs/SYNC.md)

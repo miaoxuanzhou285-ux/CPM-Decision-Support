@@ -6,6 +6,10 @@
 
 当前事实入口。研究承诺见[开题终版](EVIDENCE_INDEX.md#e001)和[导师路线图](EVIDENCE_INDEX.md#e002)。跨阶段审计核对源文档、代码、冻结配置、日志及逐样本产物。Stage I 的 11 月 30 日控制重验单列为 [EXP-X07](reports/exp-x07-time-axis.md)。历史报告见[10 月核验](EVIDENCE_INDEX.md#e004)、[11 月研究回顾](EVIDENCE_INDEX.md#e005)及[归档状态](EVIDENCE_INDEX.md#e006)。
 
+## 开题评审与当前研究响应
+
+开题评审提出细化研究思路和方案、加强数值验证。反馈原文、现有证据和剩余问题见 [评审意见与响应](../docs-background/Proposal_Review_Feedback.md)。H1–H5 与当前路线的口径对照见 [研究基线](../docs-background/RESEARCH_BASELINE.md)。这是背景材料补录，实验进度沿用下文。
+
 ## 2026-12-08 导师反馈与当前待解决问题
 
 导师进度汇报反馈 F01–F04 已登记，当前为待讨论和设计阶段。[导师会议记录](meetings/2026-12-08-supervisor-meeting.md)

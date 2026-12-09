@@ -1500,3 +1500,7 @@ write_results.py · B 批候选，待审后纳入
 ## 导师反馈记录
 
 [2026-12-08 导师研究进度汇报反馈](meetings/2026-12-08-supervisor-meeting.md)。原科研工作区路径为 `00_项目说明/meetings/2026-12-08-supervisor-meeting.md`。记录 F01–F04 及待讨论问题。源记录 SHA-256 为 `4149f766ee0d6c4c7444798a370386559257a1d4f71d766a58eeffbfaf3efff8`。
+
+## 开题依据与评审
+
+[原件版本、工作区位置与 SHA-256](../docs-background/README.md)记录开题终版、Research Roadmap 0815 及开题评审表件。[研究基线](../docs-background/RESEARCH_BASELINE.md)区分 H1–H5 的开题定义、Roadmap 补充方法和现行实验。[开题评审意见与响应](../docs-background/Proposal_Review_Feedback.md)保留原句及来源核实范围。

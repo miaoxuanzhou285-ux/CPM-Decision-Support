@@ -2,25 +2,47 @@
 
 2026-12-10 · D 批交付。以 [冻结协议](../configs/RESTORE_MANIFEST.md) 和 [核心实验自主验证清单](CORE_EXPERIMENT_REPRODUCIBILITY.md) 为依据。PR #1 的 R/N 任务来自[研究方案草案](RESEARCH_PLAN_REVISION.md)，仍待确认。运行验收见 [D 批记录](D_RUNTIME_ACCEPTANCE.md)。
 
-## 环境和恢复
+## 从 GitHub 启动
 
-准备短路径的独立 Git 检出，以及经授权取得的受控运行包 `runtime-overlay/`。运行包包含 `manifest.json`、`inventory.json`、`static-imports.json` 和 `objects/<SHA-256>`。逐路径清单包括原工作区来源、恢复位置、字节数、SHA-256 和材料类别。相同字节只存一份对象，恢复时生成独立文件。Git 检出需包含 D 批提交。
+公开代码在 `miaoxuanzhou285-ux/CPM-Decision-Support`，受控 ZIP 从私有 Release 获取。Claude 环境需要能访问该私有仓库的 GitHub 登录。首次使用 GitHub CLI 可执行 `gh auth login --hostname github.com`。Windows 验收使用 Python 3.12.7，建议短路径与至少 10 GB 可用空间。 [公开代码仓库](https://github.com/miaoxuanzhou285-ux/CPM-Decision-Support) · [私有下载入口](https://github.com/miaoxuanzhou285-ux/CPM-Decision-Support-runtime/releases/tag/d-runtime-20261210)
 
 ```powershell
-# 在独立 Git 检出根目录
+git clone https://github.com/miaoxuanzhou285-ux/CPM-Decision-Support.git cpm-checkout
+if ($LASTEXITCODE -ne 0) { throw 'GitHub clone failed' }
+Set-Location cpm-checkout
+git merge-base --is-ancestor 568b844df2b28202288860a544fb595aa2f8a308 HEAD
+if ($LASTEXITCODE -ne 0) { throw 'D batch code is unavailable' }
+
+gh auth status --hostname github.com
+if ($LASTEXITCODE -ne 0) { throw 'Sign in to GitHub CLI first' }
+$download = New-Item -ItemType Directory ../cpm-download -ErrorAction Stop
+gh release download d-runtime-20261210 --repo miaoxuanzhou285-ux/CPM-Decision-Support-runtime --dir $download.FullName --pattern 'cpm-runtime-overlay-20261210.zip.???' --pattern 'cpm-runtime-overlay-20261210.zip.parts.json'
+if ($LASTEXITCODE -ne 0) { throw 'GitHub private Release download failed' }
+python scripts/assemble_runtime_archive.py $download.FullName
+if ($LASTEXITCODE -ne 0) { throw 'ZIP assembly failed' }
+$zip = Join-Path $download.FullName 'cpm-runtime-overlay-20261210.zip'
+$expected = '3537aa688daa4ec4ff01366e6892a134d469260bdbec0ef9b8d4b03a8a05862e'
+if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash -ne $expected) { throw 'ZIP SHA-256 mismatch' }
+python -m zipfile -e $zip $download.FullName
+if ($LASTEXITCODE -ne 0) { throw 'ZIP extraction failed' }
+$bundle = Join-Path $download.FullName 'runtime-overlay'
+$copy = (Get-Location).Path
+python scripts/restore_runtime.py $bundle $copy
+if ($LASTEXITCODE -ne 0) { throw 'Runtime restore failed' }
+python scripts/restore_runtime.py $bundle $copy --verify-only
+if ($LASTEXITCODE -ne 0) { throw 'Runtime verification failed' }
+
 python -m venv .venv
 $py = (Resolve-Path .venv/Scripts/python.exe).Path
 & $py -m pip install --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple "torch==2.9.1+cpu"
 & $py -m pip install --index-url https://pypi.org/simple -r requirements.txt
 & $py -m pip check
-$bundle = "D:/authorized/runtime-overlay"
-$copy = (Get-Location).Path
-& $py scripts/restore_runtime.py $bundle $copy
-& $py scripts/restore_runtime.py $bundle $copy --verify-only
 & $py scripts/check_d12_runtime.py $copy --fold 1
 ```
 
-Windows 验收使用 Python 3.12.7、CPU PyTorch 2.9.1+cpu 和根目录锁定的直接依赖。将环境的 `pip freeze` 留在运行记录。部分历史协议保存 Windows 路径分隔符，冻结入口优先使用同平台。历史工程内的 requirements 对应更早环境。恢复器接受可信包，按目标哈希核对已有文件，并以独占写入方式恢复缺失文件。发现内容冲突时应换干净检出。仅从授权、已核验的包加载历史 Joblib 或模型对象。 [D 批材料清单](D_RUNTIME_INVENTORY.md)
+Release 提供 16 个分卷和一份分卷清单。合并脚本检查每个分卷和最终 ZIP 的 SHA-256。首次恢复应核验 4,000 条路径并补齐 3,956 个文件。第二遍核验应补齐 0 个文件。`pip check` 应通过，D12 fold 1 应得到 14 条候选记录，观察动作预测回放最大差不超过 1e-5 kp。要生成 CSV，继续执行下文 [D12 冻结运行命令](#冻结运行顺序)，输出在 `results/runs/d12_check_01`，其中应有 75 行回放记录、40 行阈值、3,144 行观察动作区间和 1,160 行分批覆盖汇总。
+
+将 `pip freeze` 留在运行记录。部分历史协议保存 Windows 路径分隔符，Linux 和 macOS 需单独验证固定路径与数值容差。恢复器按目标哈希核对已有文件，以独占写入方式恢复缺失文件。内容发生冲突时使用新的独立检出。 [D 批材料清单](D_RUNTIME_INVENTORY.md)
 
 ```text
 <独立检出>/

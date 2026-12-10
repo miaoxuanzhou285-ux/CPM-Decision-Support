@@ -1,0 +1,43 @@
+{
+  "stage": "event-based Fill change inverse-optimization qualification handoff",
+  "surrogate": "same strict Stage1/Stage2 + absolute Fill action port; HGB/RF/Action Stage",
+  "split": "quality-label GroupKFold; disjoint fit/validation/calibration/test batches",
+  "event_specs": {
+    "clean_0p02": {
+      "threshold": 0.02,
+      "exclude_events": true
+    },
+    "clean_0p05": {
+      "threshold": 0.05,
+      "exclude_events": true
+    },
+    "clean_0p10": {
+      "threshold": 0.1,
+      "exclude_events": true
+    },
+    "base_0p05": {
+      "threshold": 0.05,
+      "exclude_events": false
+    }
+  },
+  "balance": "one unique same-batch hold control per change event; hold at least 5 minutes from a qualifying change",
+  "clean_rule": "active press, full same-batch RTD window, and outside +/-5 min of stop/alarm/refill/error/clean log or drum refill",
+  "candidate_rule": "fit-batch nearest-event delta quantiles + zero + observed; absolute and delta local support",
+  "label_use": "fit/weak quality trains surrogates; validation y early-stops student; calibration/test event decisions use no Hardness",
+  "claim_boundary": "historical event-proxy rationalization only; no command, causal, policy-value, executable, optimal, or CIO claim",
+  "parameters": {
+    "seq_len": 13,
+    "seeds": "0,1,2",
+    "folds": "",
+    "weak_weight": 0.2,
+    "pseudo_weight": 0.5,
+    "confidence_quantile": 0.75,
+    "max_pseudo_windows": 3000,
+    "epochs": 80,
+    "patience": 12,
+    "quality_neighbors": 30,
+    "event_neighbors": 15,
+    "support_quantile": 0.95,
+    "result_tag": "formal"
+  }
+}

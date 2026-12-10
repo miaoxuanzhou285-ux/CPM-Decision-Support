@@ -321,3 +321,46 @@ Thumbs.db
 !/docs-background/literature/01_CPM_and_MSD/hurley2022.pdf
 !/docs-background/literature/06_Inverse_Optimization_and_CIO/dimanidis2026.pdf
 !/docs-background/literature/05_Uncertainty_and_Conformal/oliveira2024.pdf
+
+# Exact files from the controlled D runtime overlay not covered above.
+/MMPNet/models/MMPNet.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/README_STAGE1.md
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/action_conditional_physical.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/evaluate_dataset_v5_60s_student_structure_decision.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/evaluate_dataset_v5_60s_weak_supervision.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/analysis/stage1_time_axis_model.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/MultistageNet.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/__init__.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/Attention.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/DepthwiseDilatedConv.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/GatedMechanism.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/PositionalEncoding.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/model/layers/__init__.py
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/requirements-original.txt
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/results/dataset_v5_60s_student_structure_decision_w0.2_pw0.5_cq0.75_s13_max3000_bb30_bq0.75_btlmatched_weak_enteredonly_enteredonly_bootstrap_pseudo_formal_protocol.json
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/results/dataset_v5_60s_student_structure_decision_w0.2_pw0.5_cq0.75_s13_max3000_bb30_bq0.75_btlmatched_weak_weakbag1_weakbag_bootstrap_pseudo_formal_protocol.json
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/results/dataset_v5_60s_student_structure_decision_w0.2_pw0.5_cq0.75_s13_max3000_nopseudo_enteredonly_enteredonly_direct_formal_protocol.json
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/results/dataset_v5_60s_student_structure_decision_w0.2_pw0.5_cq0.75_s13_max3000_nopseudo_weakbag1_weakbag_realweak_nopseudo_formal_protocol.json
+/MultistageNet-Stage1-TeacherBootstrap-share-20260827/run_stage1.ps1
+/MultistageNet-main 2/README.md
+/MultistageNet-main 2/analysis/evaluate_dataset_v5_60s_student_structure_decision.py
+/MultistageNet-main 2/analysis/evaluate_dataset_v5_60s_weak_supervision.py
+/MultistageNet-main 2/analysis/evaluate_dataset_v5_anchors.py
+/MultistageNet-main 2/analysis/evaluate_dataset_v5_decision_gates.py
+/MultistageNet-main 2/analysis/evaluate_dataset_v5_fair_must_keep.py
+/MultistageNet-main 2/main.py
+/MultistageNet-main 2/model/MultistageNet.py
+/MultistageNet-main 2/model/layers/Attention.py
+/MultistageNet-main 2/model/layers/DepthwiseDilatedConv.py
+/MultistageNet-main 2/model/layers/GatedMechanism.py
+/MultistageNet-main 2/model/layers/PositionalEncoding.py
+/MultistageNet-main 2/requirements.txt
+/MultistageNet-main 2/utils/__init__.py
+/MultistageNet-main 2/utils/accumulator.py
+/MultistageNet-main 2/utils/dataloader.py
+/MultistageNet-main 2/utils/datautils.py
+/MultistageNet-main 2/utils/dotdict.py
+/MultistageNet-main 2/utils/set_seed.py
+/MultistageNet-main 2/utils/trainer.py
+/MultistageNet-main 2/utils/write_results.py
+/create_datasetv5_figures.py

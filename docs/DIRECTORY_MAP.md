@@ -27,3 +27,7 @@
 | 06_文献资料/、01_汇报论文成品/、原开题参考文献 | [文献知识库](../docs-background/literature/README.md) | 题录、阅读状态、单一主要归类及原文路径；全文按原权限访问。 |
 | 00_项目说明/meetings/ | [导师会议](meetings/README.md) | 已审反馈与研究者整理。 |
 | 00_项目说明/research-background/ | docs-background/ | 本地索引及共享阅读版从原工作区同步。 |
+
+## D 批运行目录
+
+受控包以 SHA-256 对象去重，再恢复两套原名工程、同级原始数据及各工程内冻结协议与产物。布局和跨工程调用见 [运行指南](EXPERIMENT_RUN_GUIDE.md)。

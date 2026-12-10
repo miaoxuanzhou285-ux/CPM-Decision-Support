@@ -16,3 +16,11 @@
 多个入口默认使用原工程的 `save/analysis/` 子目录写结果，有些不接受任意输出目录。重跑前按各原报告核对命令及先后顺序。
 
 查阅 [B 批实际纳入范围及尚缺依赖](../docs/B_PROVENANCE.md)。
+
+## D 批检查入口
+
+- `python scripts/restore_runtime.py <受控包> <独立检出>` 校验 SHA-256 并恢复原路径。加 `--verify-only` 核对已恢复内容。
+- `python scripts/check_d12_runtime.py <独立检出> --fold 1` 验证 r2 状态接口、fit 候选邻域，以及 RF、HGB、Action Stage 一个已保存种子的预测。
+- `python scripts/check_stageiv_3b_runtime.py "<独立检出>/MultistageNet-main 2"` 复算 3B 所有冻版权重及逐折评分。随机单纯形参照沿用历史种子和 500 次抽样，在每个分组批量计算并与原评分比较。
+
+[环境与各阶段运行命令](../docs/EXPERIMENT_RUN_GUIDE.md)

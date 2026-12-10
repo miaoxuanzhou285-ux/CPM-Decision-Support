@@ -97,7 +97,7 @@ Sparse-supervision learning and reliable decision support for continuous pharmac
 
 受数据授权及第三方代码许可限制，部分上游模型依赖、MSD 原始数据、处理数据、逐样本实验产物及模型检查点未纳入本仓库。
 
-完整实验复现需要恢复相应授权数据、冻结配置及相关依赖。目前尚未完成独立环境下的端到端复现验收。
+D 批将这些运行材料整理成独立受控包，恢复后可使用原实验入口。运行验收按数据重建、冒烟、检查点回放、指标复算和全量重训逐项记录。 [实验运行指南](docs/EXPERIMENT_RUN_GUIDE.md) · [D 批验收记录](docs/D_RUNTIME_ACCEPTANCE.md)
 
 ## 项目维护
 

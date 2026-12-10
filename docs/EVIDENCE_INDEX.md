@@ -1508,3 +1508,7 @@ write_results.py · B 批候选，待审后纳入
 [参考文献核验与来源索引](../docs-background/literature/LITERATURE_INDEX.md) · [研究文献矩阵](../docs-background/literature/LITERATURE_MATRIX.md) · [BibTeX](../docs-background/literature/references.bib)。文献索引保留实际版本、源路径或原文入口及授权状态。
 
 [脱敏开题报告全文](../docs-background/Thesis_Proposal_Final.md) · [实际 PDF 版本与授权](../docs-background/literature/PDF_INVENTORY.md)。论文 PDF 条目记录内容哈希、授权、仓库路径或本地保全目录。导师 Roadmap 全文继续受控，研究范围以开题终版及研究决策为准。
+
+## D 批运行证据
+
+按 [运行指南](EXPERIMENT_RUN_GUIDE.md) 查找逐样本、候选、检查点、阈值和相应入口。受控包的 `manifest.json` 是逐文件恢复清单。实际验证层级见 [D 批验收记录](D_RUNTIME_ACCEPTANCE.md)。
